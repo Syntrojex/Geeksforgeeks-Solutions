@@ -78,6 +78,4 @@ The purpose of this collection is to improve algorithmic thinking, strengthen pr
 
 **Developed with ❤️ by [Syntrojex](https://github.com/Syntrojex)**
 
-[GitHub](https://github.com/Syntrojex)
-
 </div>
